@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+psycopg[binary]
+python-dotenv
+langchain
+langgraph
+databricks-sql-connector
